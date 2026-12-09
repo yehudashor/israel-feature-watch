@@ -1,0 +1,1209 @@
+[
+ {
+  "id": 0,
+  "area": "ai",
+  "name": "Claude Duet",
+  "company": "Anthropic",
+  "status": "b",
+  "galaxy": "y",
+  "block": "acct",
+  "workaround": "אין. VPN והזמנה מחבר לא עוזרים",
+  "what": "סוכן שעובד ברקע על המייל והיומן ופונה אליך מיוזמתו. פתוח רק בארה\"ב, הודו, אינדונזיה, ברזיל ויפן",
+  "platform": "all",
+  "source": {
+   "name": "techpp",
+   "url": "https://techpp.app/update-tracker/claude-duet-supported-countries"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 1,
+  "area": "ai",
+  "name": "Claude: שאר הפיצ'רים",
+  "company": "Anthropic",
+  "status": "a",
+  "galaxy": "y",
+  "block": "none",
+  "workaround": "",
+  "what": "כל 25 הפיצ'רים שבמעקב זמינים בישראל",
+  "platform": "all",
+  "source": {
+   "name": "rollout.watch",
+   "url": "https://rollout.watch/country/il"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 2,
+  "area": "ai",
+  "name": "Gemini Tasks",
+  "company": "Google",
+  "status": "p",
+  "galaxy": "y",
+  "block": "unk",
+  "workaround": "",
+  "what": "הליבה נפתחה בחינם בישראל ב-3 בדצמבר 2026, מגיל 18. שיחות טלפון לעסקים ורכישות דרך Google Pay לא אושרו לישראל",
+  "platform": "all",
+  "source": {
+   "name": "גאדג'טי",
+   "url": "https://www.gadgety.co.il/374073/gemini-tasks-israel/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 3,
+  "area": "ai",
+  "name": "Gemini Spark",
+  "company": "Google",
+  "status": "a",
+  "galaxy": "y",
+  "block": "none",
+  "workaround": "",
+  "what": "סוכן אישי שמריץ משימות קבועות לאורך זמן. דורש מנוי AI Pro בתשלום",
+  "platform": "all",
+  "source": {
+   "name": "גאדג'טי",
+   "url": "https://www.gadgety.co.il/366613/gemini-spark-chrome-israel/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 4,
+  "area": "ai",
+  "name": "Gemini: אפליקציות מחוברות",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "u",
+  "block": "loc",
+  "workaround": "",
+  "what": "חיבור של Gemini לאפליקציות אחרות. הושק רק בארה\"ב, ב-20 בנובמבר 2026",
+  "platform": "all",
+  "source": {
+   "name": "rollout.watch",
+   "url": "https://rollout.watch/country/il"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 5,
+  "area": "ai",
+  "name": "Gemini task automation",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "u",
+  "block": "langloc",
+  "workaround": "",
+  "what": "Gemini מבצע בטלפון משימות של כמה שלבים באפליקציות אחרות, כמו הזמנת אוכל או נסיעה",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/gemini-task-automation/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 6,
+  "area": "ai",
+  "name": "Learn About",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "y",
+  "block": "loc",
+  "workaround": "",
+  "what": "מלווה לימודי שמשלב חיפוש, Gemini ועקרונות הוראה",
+  "platform": "web",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/learn-about/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 7,
+  "area": "ai",
+  "name": "Spotify extension",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "y",
+  "block": "lang",
+  "workaround": "אולי עובד כששפת הטלפון והחשבון באנגלית",
+  "what": "לבקש מ-Gemini לנגן ולחפש מוזיקה בספוטיפיי",
+  "platform": "all",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/spotify-extension/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 8,
+  "area": "ai",
+  "name": "Magic Cue",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "dev",
+  "workaround": "",
+  "what": "מציג מידע ופעולות מיוזמתו, בדיוק כשצריך",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/magic-cue/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 9,
+  "area": "ai",
+  "name": "Gemini: שאר הפיצ'רים",
+  "company": "Google",
+  "status": "a",
+  "galaxy": "y",
+  "block": "none",
+  "workaround": "",
+  "what": "14 מתוך 16 שבמעקב זמינים, כולל מחקר מעמיק ויצירת תמונות ווידאו",
+  "platform": "all",
+  "source": {
+   "name": "rollout.watch",
+   "url": "https://rollout.watch/country/il"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 10,
+  "area": "ai",
+  "name": "NotebookLM: סקירות קוליות ווידאו",
+  "company": "Google",
+  "status": "a",
+  "galaxy": "y",
+  "block": "none",
+  "workaround": "",
+  "what": "הופך מסמכים לפודקאסט או לסרטון הסבר. עובד גם בעברית",
+  "platform": "web",
+  "source": {
+   "name": "Jerusalem Post",
+   "url": "https://www.jpost.com/consumerism/article-852808"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 11,
+  "area": "web",
+  "name": "AI Mode בחיפוש",
+  "company": "Google",
+  "status": "a",
+  "galaxy": "y",
+  "block": "none",
+  "workaround": "",
+  "what": "מצב שיחה עם AI בחיפוש של גוגל. ישראל ברשימה ועברית נתמכת",
+  "platform": "all",
+  "source": {
+   "name": "עזרה של גוגל",
+   "url": "https://support.google.com/websearch/answer/16011537?hl=en"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 12,
+  "area": "web",
+  "name": "מודלים מתקדמים ב-AI Mode",
+  "company": "Google",
+  "status": "u",
+  "galaxy": "y",
+  "block": "unk",
+  "workaround": "",
+  "what": "גרסאות Gemini 4 החזקות למנויי Pro ו-Ultra. דף העזרה לא מפרט באילו מדינות",
+  "platform": "all",
+  "source": {
+   "name": "עזרה של גוגל",
+   "url": "https://support.google.com/websearch/answer/16011537?hl=en"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 13,
+  "area": "web",
+  "name": "Gemini בכרום",
+  "company": "Google",
+  "status": "a",
+  "galaxy": "y",
+  "block": "none",
+  "workaround": "",
+  "what": "עוזר בסרגל הצד של הדפדפן: מסכם דפים ומשווה בין לשוניות",
+  "platform": "web",
+  "source": {
+   "name": "גיקטיים",
+   "url": "https://www.geektime.co.il/ask-gemini-in-chrome-now-in-israel/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 14,
+  "area": "web",
+  "name": "גלישה אוטומטית בכרום",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "y",
+  "block": "loc",
+  "workaround": "",
+  "what": "Gemini גולש באתרים ומבצע בהם פעולות בשבילך. נפתח קודם בארה\"ב בלבד",
+  "platform": "web",
+  "source": {
+   "name": "גאדג'טי",
+   "url": "https://www.gadgety.co.il/366613/gemini-spark-chrome-israel/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 15,
+  "area": "web",
+  "name": "מבצעי טיסות ב-Google Flights",
+  "company": "Google",
+  "status": "a",
+  "galaxy": "y",
+  "block": "none",
+  "workaround": "",
+  "what": "כלי AI למציאת טיסות זולות. הושק גם בישראל",
+  "platform": "web",
+  "source": {
+   "name": "ynet",
+   "url": "https://www.ynetnews.com/travel/article/h1ivrktewg"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 16,
+  "area": "ws",
+  "name": "Gmail: Help me write",
+  "company": "Google",
+  "status": "h",
+  "galaxy": "y",
+  "block": "lang",
+  "workaround": "סרגל הצד של Gemini באותה אפליקציה כן עובד בעברית",
+  "what": "כתיבת מיילים עם AI",
+  "platform": "web",
+  "source": {
+   "name": "עזרה של גוגל",
+   "url": "https://support.google.com/docs/answer/14925782?hl=en"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 17,
+  "area": "ws",
+  "name": "Gmail: סיכומי שרשורים",
+  "company": "Google",
+  "status": "h",
+  "galaxy": "y",
+  "block": "lang",
+  "workaround": "סרגל הצד של Gemini באותה אפליקציה כן עובד בעברית",
+  "what": "סיכום AI של שרשור מיילים ושל תוצאות חיפוש במייל",
+  "platform": "web",
+  "source": {
+   "name": "עזרה של גוגל",
+   "url": "https://support.google.com/docs/answer/14925782?hl=en"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 18,
+  "area": "ws",
+  "name": "Gmail: הגהה",
+  "company": "Google",
+  "status": "h",
+  "galaxy": "y",
+  "block": "lang",
+  "workaround": "סרגל הצד של Gemini באותה אפליקציה כן עובד בעברית",
+  "what": "בדיקת ניסוח ושגיאות במייל",
+  "platform": "web",
+  "source": {
+   "name": "עזרה של גוגל",
+   "url": "https://support.google.com/docs/answer/14925782?hl=en"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 19,
+  "area": "ws",
+  "name": "Gmail: תשובות מוצעות",
+  "company": "Google",
+  "status": "h",
+  "galaxy": "y",
+  "block": "lang",
+  "workaround": "סרגל הצד של Gemini באותה אפליקציה כן עובד בעברית",
+  "what": "הצעות לתשובות קצרות",
+  "platform": "web",
+  "source": {
+   "name": "עזרה של גוגל",
+   "url": "https://support.google.com/docs/answer/14925782?hl=en"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 20,
+  "area": "ws",
+  "name": "Docs: Help me write ו-Help me create",
+  "company": "Google",
+  "status": "h",
+  "galaxy": "y",
+  "block": "lang",
+  "workaround": "סרגל הצד של Gemini באותה אפליקציה כן עובד בעברית",
+  "what": "כתיבה ויצירה של מסמכים עם AI",
+  "platform": "web",
+  "source": {
+   "name": "עזרה של גוגל",
+   "url": "https://support.google.com/docs/answer/14925782?hl=en"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 21,
+  "area": "ws",
+  "name": "Slides: שיפור תוכן",
+  "company": "Google",
+  "status": "h",
+  "galaxy": "y",
+  "block": "lang",
+  "workaround": "סרגל הצד של Gemini באותה אפליקציה כן עובד בעברית",
+  "what": "שיפור הטקסט במצגת",
+  "platform": "web",
+  "source": {
+   "name": "עזרה של גוגל",
+   "url": "https://support.google.com/docs/answer/14925782?hl=en"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 22,
+  "area": "ws",
+  "name": "Meet: Take notes for me",
+  "company": "Google",
+  "status": "h",
+  "galaxy": "y",
+  "block": "lang",
+  "workaround": "",
+  "what": "סיכום פגישה אוטומטי",
+  "platform": "web",
+  "source": {
+   "name": "עזרה של גוגל",
+   "url": "https://support.google.com/docs/answer/14925782?hl=en"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 23,
+  "area": "ws",
+  "name": "סרגל הצד של Gemini",
+  "company": "Google",
+  "status": "a",
+  "galaxy": "y",
+  "block": "none",
+  "workaround": "",
+  "what": "ב-Gmail, Docs, Sheets, Slides ו-Drive. עובד בעברית",
+  "platform": "web",
+  "source": {
+   "name": "עזרה של גוגל",
+   "url": "https://support.google.com/docs/answer/14925782?hl=en"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 24,
+  "area": "ws",
+  "name": "Meet: תרגום דיבור",
+  "company": "Google",
+  "status": "a",
+  "galaxy": "y",
+  "block": "none",
+  "workaround": "",
+  "what": "תרגום דיבור בזמן אמת בפגישה. עברית נתמכת",
+  "platform": "web",
+  "source": {
+   "name": "עזרה של גוגל",
+   "url": "https://support.google.com/docs/answer/14925782?hl=en"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 25,
+  "area": "ws",
+  "name": "Sheets: פונקציית AI",
+  "company": "Google",
+  "status": "a",
+  "galaxy": "y",
+  "block": "none",
+  "workaround": "",
+  "what": "נוסחה שמפעילה AI על תאים. עובדת בעברית",
+  "platform": "web",
+  "source": {
+   "name": "עזרה של גוגל",
+   "url": "https://support.google.com/docs/answer/14925782?hl=en"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 26,
+  "area": "call",
+  "name": "Call Recording",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "u",
+  "block": "loc",
+  "workaround": "",
+  "what": "הקלטת שיחות באפליקציית הטלפון של גוגל. לא נוגע לאפליקציית הטלפון של סמסונג",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/call-recording/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 27,
+  "area": "call",
+  "name": "Call Screen",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "u",
+  "block": "loc",
+  "workaround": "",
+  "what": "מברר מי מתקשר ולמה לפני שעונים",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/call-screen/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 28,
+  "area": "call",
+  "name": "Call Screen with Gemini",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "dev",
+  "workaround": "",
+  "what": "Gemini עונה למספר לא מוכר ומנהל איתו שיחה",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/gemini-call-screen/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 29,
+  "area": "call",
+  "name": "Call for Me",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "dev",
+  "workaround": "",
+  "what": "Gemini מתקשר לעסקים בשבילך וממתין על הקו",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/call-for-me/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 30,
+  "area": "call",
+  "name": "Call Notes",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "sim",
+  "workaround": "",
+  "what": "סיכום אוטומטי של שיחות, באנגלית בלבד",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/call-notes/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 31,
+  "area": "call",
+  "name": "Call Scam Detection",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "sim",
+  "workaround": "",
+  "what": "זיהוי שיחות הונאה בזמן אמת",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/call-scam-detection/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 32,
+  "area": "call",
+  "name": "Hold for me",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "dev",
+  "workaround": "",
+  "what": "ממתין בשבילך על הקו ומתריע כשנציג עונה",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/hold-for-me/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 33,
+  "area": "call",
+  "name": "Direct My Call",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "dev",
+  "workaround": "",
+  "what": "מציג על המסך את התפריט הקולי של עסק",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/direct-my-call/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 34,
+  "area": "call",
+  "name": "Take a Message",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "u",
+  "block": "unk",
+  "workaround": "",
+  "what": "עונה להודעות קוליות ומתמלל אותן",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/take-a-message/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 35,
+  "area": "kb",
+  "name": "Assistant voice typing",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "u",
+  "block": "lang",
+  "workaround": "אולי עובד כשהטלפון וחשבון גוגל מוגדרים לאנגלית (ארה\"ב)",
+  "what": "הקלדה קולית משופרת ב-Gboard",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/assistant-voice-typing/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 36,
+  "area": "kb",
+  "name": "Smart Compose",
+  "company": "Google",
+  "status": "h",
+  "galaxy": "u",
+  "block": "lang",
+  "workaround": "",
+  "what": "השלמת משפטים בזמן הקלדה ב-Gboard",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/smart-compose/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 37,
+  "area": "kb",
+  "name": "Writing tools",
+  "company": "Google",
+  "status": "h",
+  "galaxy": "u",
+  "block": "langloc",
+  "workaround": "",
+  "what": "שיפור ניסוח של טקסט ב-Gboard",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/writing-tools/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 38,
+  "area": "kb",
+  "name": "Fix it / Proofread",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "u",
+  "block": "langloc",
+  "workaround": "",
+  "what": "תיקון שגיאות בטקסט ב-Gboard",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/fix-it/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 39,
+  "area": "kb",
+  "name": "Custom stickers in Gboard",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "lang",
+  "workaround": "לפי המקור אפשר להתקין ידנית",
+  "what": "יצירת מדבקות בתוך המקלדת",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/custom-stickers-in-gboard/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 40,
+  "area": "kb",
+  "name": "Scam warnings in Gboard",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "dev",
+  "workaround": "",
+  "what": "אזהרה כשצ'אט באפליקציה אחרת נראה כמו הונאה",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/gboard-scam-warnings/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 41,
+  "area": "kb",
+  "name": "Scam Detection ב-Google Messages",
+  "company": "Google",
+  "status": "h",
+  "galaxy": "u",
+  "block": "loc",
+  "workaround": "",
+  "what": "זיהוי הודעות הונאה. אין עברית",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/scam-detection/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 42,
+  "area": "rec",
+  "name": "Real-time transcription",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "dev",
+  "workaround": "אולי עובד כשהטלפון וחשבון גוגל מוגדרים לאנגלית (ארה\"ב)",
+  "what": "תמלול בזמן אמת באפליקציית ההקלטות",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/real-time-transcription/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 43,
+  "area": "rec",
+  "name": "Summarization",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "dev",
+  "workaround": "",
+  "what": "סיכום של הקלטות מתומללות",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/transcription-summarization/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 44,
+  "area": "rec",
+  "name": "זיהוי דוברים בהקלטה",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "dev",
+  "workaround": "אולי עובד כשהטלפון וחשבון גוגל מוגדרים לאנגלית (ארה\"ב)",
+  "what": "מסמן מי מדבר בכל קטע",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/transcription-summarization-copy/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 45,
+  "area": "rec",
+  "name": "Expressive Captions",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "u",
+  "block": "loc",
+  "workaround": "",
+  "what": "כתוביות שמראות רגש ועוצמת דיבור, באנגלית בלבד",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/expressive-captions/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 46,
+  "area": "rec",
+  "name": "Live Translate for media",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "dev",
+  "workaround": "",
+  "what": "דיבוב סרטונים ופודקאסטים בזמן אמת. עוד לא נפתח באף מדינה",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/live-translate-media/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 47,
+  "area": "ph",
+  "name": "Ask Photos",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "dev",
+  "workaround": "",
+  "what": "עריכת תמונות בבקשה במילים",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/ask-photos/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 48,
+  "area": "ph",
+  "name": "Camera Looks",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "dev",
+  "workaround": "",
+  "what": "בחירת סגנון צילום ברגע הצילום",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/camera-looks/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 49,
+  "area": "ph",
+  "name": "Magic Capture",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "dev",
+  "workaround": "",
+  "what": "מצלם רצף ובוחר את התמונות והקטע הטובים",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/magic-capture/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 50,
+  "area": "ph",
+  "name": "Instant Night Sight",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "dev",
+  "workaround": "",
+  "what": "צילום לילה מהיר יותר",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/instant-night-sight/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 51,
+  "area": "sos",
+  "name": "Car Crash Detection",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "u",
+  "block": "langloc",
+  "workaround": "",
+  "what": "מזהה תאונה ומחייג לחירום. אין עברית",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/car-crash-detection/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 52,
+  "area": "sos",
+  "name": "Satellite SOS",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "dev",
+  "workaround": "",
+  "what": "פנייה לחירום דרך לוויין כשאין קליטה",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/satellite-sos/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 53,
+  "area": "sos",
+  "name": "Android Emergency Live Video",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "u",
+  "block": "loc",
+  "workaround": "",
+  "what": "שיתוף וידאו חי עם שירותי החירום",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/android-emergency-live-video/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 54,
+  "area": "sos",
+  "name": "Loss of Pulse Detection",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "dev",
+  "workaround": "",
+  "what": "השעון מזהה הפסקת דופק וקורא לעזרה",
+  "platform": "w",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/loss-of-pulse-detection/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 55,
+  "area": "gen",
+  "name": "Digital ID ב-Google Wallet",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "u",
+  "block": "loc",
+  "workaround": "",
+  "what": "תעודה מזהה דיגיטלית בארנק. פתוח רק בשתי מדינות",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/digital-id/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 56,
+  "area": "gen",
+  "name": "Create My Widget",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "dev",
+  "workaround": "",
+  "what": "מתארים ווידג'ט במילים ו-Gemini בונה אותו",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/create-my-widget/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 57,
+  "area": "gen",
+  "name": "סיכום AI של מזג האוויר",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "dev",
+  "workaround": "",
+  "what": "סיכום תחזית באפליקציית מזג האוויר של פיקסל",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/ai-summary-of-weather-forecast/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 58,
+  "area": "gen",
+  "name": "Take body temperature",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "dev",
+  "workaround": "",
+  "what": "מדידת חום גוף עם הטלפון",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/take-body-temperature/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 59,
+  "area": "gen",
+  "name": "HiLight ב-Google Messages",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "n",
+  "block": "dev",
+  "workaround": "",
+  "what": "נורה בגב הטלפון שמאירה בהודעה מאנשים מועדפים",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/hilight-messages/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 60,
+  "area": "gen",
+  "name": "Sign-to-text",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "u",
+  "block": "lang",
+  "workaround": "",
+  "what": "תרגום שפת סימנים אמריקאית לטקסט במקלדת",
+  "platform": "ph",
+  "source": {
+   "name": "whereisenabled",
+   "url": "https://www.whereisenabled.com/feature/sign-to-text/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 61,
+  "area": "sam",
+  "name": "Live Translate ו-Interpreter",
+  "company": "Samsung",
+  "status": "h",
+  "galaxy": "y",
+  "block": "lang",
+  "workaround": "להשתמש בכלי של גוגל שיודע עברית, כמו המתרגם או Gemini. אפשר להגדיר את הפיצ'ר לאנגלית, אבל אז הוא יעבוד רק על תוכן באנגלית",
+  "what": "תרגום שיחות טלפון ושיחות פנים אל פנים. 24 שפות, בלי עברית. סמסונג אמרה בפורום שאין תאריך לעברית",
+  "platform": "ph",
+  "source": {
+   "name": "סמסונג",
+   "url": "https://news.samsung.com/global/samsung-expands-language-support-across-ai-experiences-on-galaxy"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 62,
+  "area": "sam",
+  "name": "Note Assist ו-Transcript Assist",
+  "company": "Samsung",
+  "status": "h",
+  "galaxy": "y",
+  "block": "lang",
+  "workaround": "להשתמש בכלי של גוגל שיודע עברית, כמו המתרגם או Gemini. אפשר להגדיר את הפיצ'ר לאנגלית, אבל אז הוא יעבוד רק על תוכן באנגלית",
+  "what": "סיכום ותמלול של פתקים והקלטות, באותן 24 שפות",
+  "platform": "ph",
+  "source": {
+   "name": "סמסונג",
+   "url": "https://news.samsung.com/global/samsung-expands-language-support-across-ai-experiences-on-galaxy"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 63,
+  "area": "sam",
+  "name": "Bixby",
+  "company": "Samsung",
+  "status": "h",
+  "galaxy": "y",
+  "block": "lang",
+  "workaround": "",
+  "what": "העוזר הקולי של סמסונג. 12 שפות, בלי עברית",
+  "platform": "ph",
+  "source": {
+   "name": "סמסונג",
+   "url": "https://news.samsung.com/global/samsung-expands-language-support-across-ai-experiences-on-galaxy"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 64,
+  "area": "sam",
+  "name": "Writing Assist",
+  "company": "Samsung",
+  "status": "a",
+  "galaxy": "y",
+  "block": "none",
+  "workaround": "",
+  "what": "שיפור ניסוח של הודעות. עברית ברשימת השפות",
+  "platform": "ph",
+  "source": {
+   "name": "סמסונג",
+   "url": "https://www.samsung.com/us/business/galaxy-ai/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 65,
+  "area": "sam",
+  "name": "Photo Assist",
+  "company": "Samsung",
+  "status": "a",
+  "galaxy": "y",
+  "block": "none",
+  "workaround": "",
+  "what": "עריכת תמונות עם AI. עברית ברשימת השפות",
+  "platform": "ph",
+  "source": {
+   "name": "סמסונג",
+   "url": "https://www.samsung.com/us/galaxy-ai/"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 66,
+  "area": "app",
+  "name": "Google TV",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "y",
+  "block": "store",
+  "workaround": "להוריד קובץ התקנה מאתר מראה מוכר. ייתכן שהשירות עצמו לא יעבוד",
+  "what": "אפליקציית הסרטים והסדרות של גוגל",
+  "platform": "ph",
+  "source": {
+   "name": "googleplaycensorship",
+   "url": "https://googleplaycensorship.com/play-store-monitor/na/il"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 67,
+  "area": "app",
+  "name": "Google Play Books",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "y",
+  "block": "store",
+  "workaround": "להוריד קובץ התקנה מאתר מראה מוכר. ייתכן שהשירות עצמו לא יעבוד",
+  "what": "ספרים וספרי שמע",
+  "platform": "ph",
+  "source": {
+   "name": "googleplaycensorship",
+   "url": "https://googleplaycensorship.com/play-store-monitor/na/il"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 68,
+  "area": "app",
+  "name": "Google Opinion Rewards",
+  "company": "Google",
+  "status": "b",
+  "galaxy": "y",
+  "block": "store",
+  "workaround": "להוריד קובץ התקנה מאתר מראה מוכר. ייתכן שהשירות עצמו לא יעבוד",
+  "what": "סקרים בתמורה לקרדיט בחנות",
+  "platform": "ph",
+  "source": {
+   "name": "googleplaycensorship",
+   "url": "https://googleplaycensorship.com/play-store-monitor/na/il"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 69,
+  "area": "app",
+  "name": "ועוד כ-235 אפליקציות",
+  "company": "שונות",
+  "status": "b",
+  "galaxy": "y",
+  "block": "store",
+  "workaround": "",
+  "what": "238 מתוך 1,634 אפליקציות נפוצות שנבדקו חסרות בחנות הישראלית. רובן שירותים מקומיים של מדינות אחרות",
+  "platform": "ph",
+  "source": {
+   "name": "googleplaycensorship",
+   "url": "https://googleplaycensorship.com/play-store-monitor/na/il"
+  },
+  "checked": "2026-12-09"
+ },
+ {
+  "id": 70,
+  "area": "dev",
+  "name": "טלפוני פיקסל",
+  "company": "Google",
+  "status": "p",
+  "galaxy": "n",
+  "block": "store",
+  "workaround": "לקנות דרך היבואן",
+  "what": "לפי גאדג'טי, פיקסל נמכר בישראל דרך יבואן מקומי ולא ישירות מגוגל",
+  "platform": "ph",
+  "source": {
+   "name": "גאדג'טי",
+   "url": "https://www.gadgety.co.il/364185/pixel-11-pro-israel-electra/"
+  },
+  "checked": "2026-12-09"
+ }
+]
