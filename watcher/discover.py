@@ -12,7 +12,7 @@ import re
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
-from common import (DATA, ROOT, STATE, fetch, html_to_lines, load_json, now_iso, save_json, sha, telegram)
+from common import (DATA, ROOT, STATE, allowed, fetch, html_to_lines, load_json, now_iso, save_json, sha, telegram)
 
 MAX_ITEMS = 80
 EXCERPT = 300
@@ -75,6 +75,8 @@ Answer with a JSON array only: [{"i":0,"type":"...","feature":"...","company":".
 def call_model(batch):
     lines = "\n".join(json.dumps({"i": i, **{k: b[k] for k in ("source", "title", "text")}, "links": b.get("links", [])[:6]},
                                  ensure_ascii=False) for i, b in enumerate(batch))
+    if os.environ.get("FAKE_MODEL_RESPONSE"):  # tests only
+        return json.loads(open(os.environ["FAKE_MODEL_RESPONSE"], encoding="utf-8").read())
     if os.environ.get("GEMINI_API_KEY"):
         model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
         body = {"contents": [{"parts": [{"text": PROMPT + "\n" + lines}]}],
@@ -148,10 +150,19 @@ def run():
     else:
         head = "פיצ'רים חדשים והרחבות שזוהו היום:"
         for r in result:
-            b = batch[r.get("i", 0)] if 0 <= r.get("i", -1) < len(batch) else {}
-            rec = {"at": now_iso(), "type": r.get("type"), "feature": r.get("feature"), "company": r.get("company"),
-                   "israel": r.get("israel"), "he": r.get("he"), "link": b.get("link") or (b.get("links") or [""])[0],
-                   "availability_url": r.get("availability_url") or "", "source": b.get("source")}
+            if not isinstance(r, dict) or r.get("type") not in ("new_feature", "expansion"):
+                continue
+            i = r.get("i")
+            b = batch[i] if isinstance(i, int) and 0 <= i < len(batch) else {}
+            # The model read untrusted text, so its answer is treated as data: short strings only,
+            # and a page it suggests is watched only if it sits on an official domain.
+            url = str(r.get("availability_url") or "")
+            rec = {"at": now_iso(), "type": r["type"], "feature": str(r.get("feature") or "")[:120],
+                   "company": str(r.get("company") or "")[:60],
+                   "israel": r.get("israel") if r.get("israel") in ("yes", "no", "unknown") else "unknown",
+                   "he": str(r.get("he") or "")[:400], "link": b.get("link") or (b.get("links") or [""])[0],
+                   "availability_url": url if allowed(url, src.get("allowed_domains", [])) else "",
+                   "source": b.get("source")}
             new_page = rec["availability_url"] and rec["availability_url"] not in known_urls
             rec["watching"] = bool(rec["availability_url"])
             found.insert(0, rec)

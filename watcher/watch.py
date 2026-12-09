@@ -5,7 +5,7 @@ turn it into text lines, and compare only the lines that mention Israel or Hebre
 No model is involved. Every change is written to docs/data/changes.json and sent to Telegram.
 """
 import sys
-from common import (DATA, ROOT, STATE, fetch, html_to_lines, load_json, now_iso, save_json, sha, telegram)
+from common import (DATA, ROOT, STATE, allowed, fetch, html_to_lines, load_json, now_iso, save_json, sha, telegram)
 
 
 def hits(lines, terms):
@@ -24,7 +24,7 @@ def run():
     known = {p["url"] for p in pages}
     for d in load_json(DATA / "discovered.json", []):  # pages the daily discovery found
         u = d.get("availability_url")
-        if u and u not in known:
+        if u and u not in known and allowed(u, src.get("allowed_domains", [])):
             known.add(u)
             pages.append({"id": "disc-" + sha(u), "company": d.get("company") or "", "product": d.get("feature") or u, "url": u})
     for pg in pages:

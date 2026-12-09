@@ -32,6 +32,17 @@ def save_json(path, obj):
     Path(path).write_text(json.dumps(obj, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+MAX_BYTES = 5_000_000
+
+
+def allowed(url, domains):
+    """Only https URLs on an official domain may be added to the watch list by the model."""
+    from urllib.parse import urlparse
+    u = urlparse(url or "")
+    host = (u.hostname or "").lower()
+    return u.scheme == "https" and any(host == d or host.endswith("." + d) for d in domains)
+
+
 def fetch(url, etag=None, last_modified=None, timeout=40):
     """Return (status, body_text, etag, last_modified). status 304 means unchanged, body None."""
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.8"})
@@ -41,7 +52,9 @@ def fetch(url, etag=None, last_modified=None, timeout=40):
         req.add_header("If-Modified-Since", last_modified)
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
-            raw = r.read()
+            raw = r.read(MAX_BYTES + 1)
+            if len(raw) > MAX_BYTES:
+                raise ValueError("page larger than 5MB, skipped")
             charset = r.headers.get_content_charset() or "utf-8"
             return r.status, raw.decode(charset, "replace"), r.headers.get("ETag"), r.headers.get("Last-Modified")
     except urllib.error.HTTPError as e:
