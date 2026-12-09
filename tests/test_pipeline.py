@@ -7,6 +7,7 @@ import subprocess
 import sys
 import tempfile
 import threading
+import time
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
@@ -49,6 +50,7 @@ def main():
     assert "מקור הפסיק לעבוד" in out1, out1
     out1b = run("discover.py", home)
     assert "first_run=True" in out1b, out1b
+    time.sleep(1.2)  # Last-Modified has one-second precision; a same-second edit would look unchanged
 
     (web / "page.html").write_text("<html><body><h2>Countries</h2><ul><li>United States</li><li>Japan</li><li>Israel</li></ul></body></html>")
     (web / "feed.xml").write_text('<rss><channel><item><title>New: Duet expands</title><link>http://x/new</link><guid>2</guid><description>Duet now in more countries</description></item><item><title>Old post</title><link>http://x/old</link><guid>1</guid></item></channel></rss>')
