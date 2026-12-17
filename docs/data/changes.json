@@ -1,5 +1,31 @@
 [
  {
+  "at": "2026-12-17T19:47:23Z",
+  "kind": "page",
+  "source": "chrome-gemini",
+  "company": "Google",
+  "product": "Gemini בכרום",
+  "url": "https://support.google.com/chrome/answer/16283624?hl=en",
+  "added": [
+   "Afrikaans‎català‎dansk‎Deutsch‎eesti‎English (United Kingdom)‎español‎español (Latinoamérica)‎Filipino‎français‎hrvatski‎Indonesia‎isiZulu‎italiano‎Kiswahili‎latviešu‎lietuvių‎magyar‎Melayu‎Nederlands‎norsk‎polski‎português‎português (Brasil)‎română‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎čeština‎Ελληνικά‎български‎русский‎српски‎українська‎‏עברית‏العربية‏فارسیमराठी‎हिन्दी‎తెలుగు‎ไท"
+  ],
+  "removed": []
+ },
+ {
+  "at": "2026-12-17T19:47:21Z",
+  "kind": "page",
+  "source": "community-play-il",
+  "company": "קהילה",
+  "product": "אפליקציות שחסרות בחנות הישראלית",
+  "url": "https://googleplaycensorship.com/play-store-monitor/na/il",
+  "added": [
+   "Google Play in Israel looks typical: about as many widely-used apps are missing here as in most others Google operates. 14.5% of the apps with 10,000+ user ratings worldwide that we have tested here are unavailable but still available somewhere else — 247 of 1,701, against 16.9% for the typical storefront."
+  ],
+  "removed": [
+   "Google Play in Israel looks typical: about as many widely-used apps are missing here as in most others Google operates. 14.5% of the apps with 10,000+ user ratings worldwide that we have tested here are unavailable but still available somewhere else — 246 of 1,697, against 17.0% for the typical storefront."
+  ]
+ },
+ {
   "at": "2026-12-17T13:23:29Z",
   "kind": "page",
   "source": "chrome-gemini",
