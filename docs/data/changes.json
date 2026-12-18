@@ -1,5 +1,31 @@
 [
  {
+  "at": "2026-12-18T09:48:18Z",
+  "kind": "page",
+  "source": "community-play-il",
+  "company": "קהילה",
+  "product": "אפליקציות שחסרות בחנות הישראלית",
+  "url": "https://googleplaycensorship.com/play-store-monitor/na/il",
+  "added": [
+   "Google Play in Israel looks typical: about as many widely-used apps are missing here as in most others Google operates. 14.5% of the apps with 10,000+ user ratings worldwide that we have tested here are unavailable but still available somewhere else — 248 of 1,711, against 16.8% for the typical storefront."
+  ],
+  "removed": [
+   "Google Play in Israel looks typical: about as many widely-used apps are missing here as in most others Google operates. 14.5% of the apps with 10,000+ user ratings worldwide that we have tested here are unavailable but still available somewhere else — 247 of 1,701, against 16.9% for the typical storefront."
+  ]
+ },
+ {
+  "at": "2026-12-18T09:48:14Z",
+  "kind": "page",
+  "source": "play-content",
+  "company": "Google",
+  "product": "Google Play: תוכן לפי מדינה",
+  "url": "https://support.google.com/googleplay/answer/2843119?hl=en",
+  "added": [
+   "Afrikaans‎azərbaycan‎dansk‎Deutsch‎eesti‎English (United Kingdom)‎español‎español (Latinoamérica)‎Filipino‎français‎français (Canada)‎Gaeilge‎hrvatski‎Indonesia‎italiano‎latviešu‎lietuvių‎magyar‎Malti‎Melayu‎Nederlands‎norsk‎polski‎português‎português (Brasil)‎română‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎íslenska‎čeština‎Ελληνικά‎български‎русский‎српски‎українська‎‏עברית‏اردو‏الع"
+  ],
+  "removed": []
+ },
+ {
   "at": "2026-12-18T00:44:52Z",
   "kind": "page",
   "source": "community-rollout",
