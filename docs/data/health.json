@@ -57,115 +57,115 @@
  },
  "gemini-features": {
   "ok": true,
-  "at": "2026-12-18T22:08:44Z",
+  "at": "2026-12-19T05:25:03Z",
   "url": "https://support.google.com/gemini/answer/16275805?hl=en",
   "status": 200
  },
  "gemini-web": {
   "ok": true,
-  "at": "2026-12-18T22:08:44Z",
+  "at": "2026-12-19T05:25:03Z",
   "url": "https://support.google.com/gemini/answer/13575153?hl=en",
   "status": 200
  },
  "ai-mode": {
   "ok": true,
-  "at": "2026-12-18T22:08:45Z",
+  "at": "2026-12-19T05:25:03Z",
   "url": "https://support.google.com/websearch/answer/16011537?hl=en",
   "status": 200
  },
  "workspace-gemini-langs": {
   "ok": true,
-  "at": "2026-12-18T22:08:45Z",
+  "at": "2026-12-19T05:25:04Z",
   "url": "https://support.google.com/docs/answer/14925782?hl=en",
   "status": 200
  },
  "gemini-api-regions": {
   "ok": true,
-  "at": "2026-12-18T22:08:45Z",
+  "at": "2026-12-19T05:25:04Z",
   "url": "https://ai.google.dev/gemini-api/docs/available-regions",
   "status": 200
  },
  "google-store-regions": {
   "ok": true,
-  "at": "2026-12-18T22:08:46Z",
+  "at": "2026-12-19T05:25:04Z",
   "url": "https://support.google.com/store/answer/2462844?hl=en",
   "status": 200
  },
  "play-content": {
   "ok": true,
-  "at": "2026-12-18T22:08:46Z",
+  "at": "2026-12-19T05:25:05Z",
   "url": "https://support.google.com/googleplay/answer/2843119?hl=en",
   "status": 200
  },
  "maps-coverage": {
   "ok": true,
-  "at": "2026-12-18T22:08:47Z",
+  "at": "2026-12-19T05:25:06Z",
   "url": "https://developers.google.com/maps/coverage",
   "status": 200
  },
  "pixel-features": {
   "ok": true,
-  "at": "2026-12-18T22:08:47Z",
+  "at": "2026-12-19T05:25:06Z",
   "url": "https://support.google.com/pixelphone/answer/16490965?hl=en",
   "status": 200
  },
  "anthropic-regions": {
   "ok": true,
-  "at": "2026-12-18T22:08:47Z",
+  "at": "2026-12-19T05:25:06Z",
   "url": "https://www.anthropic.com/legal/supported-regions",
   "status": 200
  },
  "openai-countries": {
   "ok": true,
-  "at": "2026-12-18T22:08:48Z",
+  "at": "2026-12-19T05:25:06Z",
   "url": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
   "status": 200
  },
  "galaxy-ai-langs": {
   "ok": true,
-  "at": "2026-12-18T22:08:49Z",
+  "at": "2026-12-19T05:25:07Z",
   "url": "https://www.samsung.com/levant/support/mobile-devices/galaxy-ai-languages-usage-guide/",
   "status": 200
  },
  "community-whereisenabled": {
   "ok": true,
-  "at": "2026-12-18T22:08:49Z",
+  "at": "2026-12-19T05:25:08Z",
   "url": "https://www.whereisenabled.com/country/il/",
   "status": 304
  },
  "community-rollout": {
   "ok": true,
-  "at": "2026-12-18T22:08:51Z",
+  "at": "2026-12-19T05:25:09Z",
   "url": "https://rollout.watch/country/il",
   "status": 200
  },
  "community-play-il": {
   "ok": true,
-  "at": "2026-12-18T22:08:52Z",
+  "at": "2026-12-19T05:25:09Z",
   "url": "https://googleplaycensorship.com/play-store-monitor/na/il",
   "status": 200
  },
  "youtube-premium": {
   "ok": true,
-  "at": "2026-12-18T22:08:52Z",
+  "at": "2026-12-19T05:25:10Z",
   "url": "https://support.google.com/youtube/answer/6307365?hl=en",
   "status": 200
  },
  "youtube-music": {
   "ok": true,
-  "at": "2026-12-18T22:08:52Z",
+  "at": "2026-12-19T05:25:10Z",
   "url": "https://support.google.com/youtubemusic/answer/6313540?hl=en",
   "status": 200
  },
  "chrome-gemini": {
   "ok": true,
-  "at": "2026-12-18T22:08:53Z",
+  "at": "2026-12-19T05:25:10Z",
   "url": "https://support.google.com/chrome/answer/16283624?hl=en",
   "status": 200
  },
  "photos-ask": {
   "ok": true,
-  "at": "2026-12-18T22:08:53Z",
+  "at": "2026-12-19T05:25:10Z",
   "url": "https://support.google.com/photos/answer/15318661?hl=en",
   "status": 200
  }
