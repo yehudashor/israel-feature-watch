@@ -1,58 +1,58 @@
 {
  "feed:workspace-updates": {
   "ok": true,
-  "at": "2026-12-22T12:06:12Z",
+  "at": "2026-12-23T11:50:02Z",
   "url": "https://workspaceupdates.googleblog.com/feeds/posts/default"
  },
  "feed:google-blog": {
   "ok": true,
-  "at": "2026-12-22T12:06:13Z",
+  "at": "2026-12-23T11:50:02Z",
   "url": "https://blog.google/rss/"
  },
  "feed:gemini-release-notes": {
   "ok": true,
-  "at": "2026-12-22T12:06:13Z",
+  "at": "2026-12-23T11:50:02Z",
   "url": "https://gemini.google/release-notes/"
  },
  "feed:claude-release-notes": {
   "ok": true,
-  "at": "2026-12-22T12:06:13Z",
+  "at": "2026-12-23T11:50:03Z",
   "url": "https://support.claude.com/en/articles/12138966-release-notes"
  },
  "feed:samsung-newsroom": {
   "ok": true,
-  "at": "2026-12-22T12:06:14Z",
+  "at": "2026-12-23T11:50:03Z",
   "url": "https://news.samsung.com/global/feed"
  },
  "feed:9to5google": {
   "ok": true,
-  "at": "2026-12-22T12:06:14Z",
+  "at": "2026-12-23T11:50:03Z",
   "url": "https://9to5google.com/feed/"
  },
  "feed:gadgety": {
   "ok": false,
-  "at": "2026-12-22T12:06:14Z",
+  "at": "2026-12-23T11:50:03Z",
   "url": "https://www.gadgety.co.il/feed/",
   "error": "HTTP Error 403: Forbidden"
  },
  "feed:geektime": {
   "ok": true,
-  "at": "2026-12-22T12:06:16Z",
+  "at": "2026-12-23T11:50:06Z",
   "url": "https://www.geektime.co.il/feed/"
  },
  "feed:openai-release-notes": {
   "ok": true,
-  "at": "2026-12-22T12:06:17Z",
+  "at": "2026-12-23T11:50:06Z",
   "url": "https://openai.com/products/release-notes/rss.xml"
  },
  "feed:chatgpt-release-notes": {
   "ok": true,
-  "at": "2026-12-22T12:06:17Z",
+  "at": "2026-12-23T11:50:06Z",
   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
  },
  "feed:openai-news": {
   "ok": true,
-  "at": "2026-12-22T12:06:17Z",
+  "at": "2026-12-23T11:50:06Z",
   "url": "https://openai.com/news/rss.xml"
  },
  "gemini-features": {
