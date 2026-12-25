@@ -56,117 +56,117 @@
   "url": "https://openai.com/news/rss.xml"
  },
  "gemini-features": {
-  "ok": true,
-  "at": "2026-12-25T01:25:23Z",
-  "url": "https://support.google.com/gemini/answer/16275805?hl=en",
-  "status": 200
+  "ok": false,
+  "at": "2026-12-25T10:45:16Z",
+  "error": "HTTP Error 429: Too Many Requests",
+  "url": "https://support.google.com/gemini/answer/16275805?hl=en"
  },
  "gemini-web": {
-  "ok": true,
-  "at": "2026-12-25T01:25:23Z",
-  "url": "https://support.google.com/gemini/answer/13575153?hl=en",
-  "status": 200
+  "ok": false,
+  "at": "2026-12-25T10:45:17Z",
+  "error": "HTTP Error 429: Too Many Requests",
+  "url": "https://support.google.com/gemini/answer/13575153?hl=en"
  },
  "ai-mode": {
-  "ok": true,
-  "at": "2026-12-25T01:25:24Z",
-  "url": "https://support.google.com/websearch/answer/16011537?hl=en",
-  "status": 200
+  "ok": false,
+  "at": "2026-12-25T10:45:17Z",
+  "error": "HTTP Error 429: Too Many Requests",
+  "url": "https://support.google.com/websearch/answer/16011537?hl=en"
  },
  "workspace-gemini-langs": {
-  "ok": true,
-  "at": "2026-12-25T01:25:24Z",
-  "url": "https://support.google.com/docs/answer/14925782?hl=en",
-  "status": 200
+  "ok": false,
+  "at": "2026-12-25T10:45:17Z",
+  "error": "HTTP Error 429: Too Many Requests",
+  "url": "https://support.google.com/docs/answer/14925782?hl=en"
  },
  "gemini-api-regions": {
   "ok": true,
-  "at": "2026-12-25T01:25:25Z",
+  "at": "2026-12-25T10:45:18Z",
   "url": "https://ai.google.dev/gemini-api/docs/available-regions",
   "status": 200
  },
  "google-store-regions": {
-  "ok": true,
-  "at": "2026-12-25T01:25:25Z",
-  "url": "https://support.google.com/store/answer/2462844?hl=en",
-  "status": 200
+  "ok": false,
+  "at": "2026-12-25T10:45:19Z",
+  "error": "HTTP Error 429: Too Many Requests",
+  "url": "https://support.google.com/store/answer/2462844?hl=en"
  },
  "play-content": {
-  "ok": true,
-  "at": "2026-12-25T01:25:26Z",
-  "url": "https://support.google.com/googleplay/answer/2843119?hl=en",
-  "status": 200
+  "ok": false,
+  "at": "2026-12-25T10:45:19Z",
+  "error": "HTTP Error 429: Too Many Requests",
+  "url": "https://support.google.com/googleplay/answer/2843119?hl=en"
  },
  "maps-coverage": {
   "ok": true,
-  "at": "2026-12-25T01:25:26Z",
+  "at": "2026-12-25T10:45:20Z",
   "url": "https://developers.google.com/maps/coverage",
   "status": 200
  },
  "pixel-features": {
-  "ok": true,
-  "at": "2026-12-25T01:25:27Z",
-  "url": "https://support.google.com/pixelphone/answer/16490965?hl=en",
-  "status": 200
+  "ok": false,
+  "at": "2026-12-25T10:45:20Z",
+  "error": "HTTP Error 429: Too Many Requests",
+  "url": "https://support.google.com/pixelphone/answer/16490965?hl=en"
  },
  "anthropic-regions": {
   "ok": true,
-  "at": "2026-12-25T01:25:27Z",
+  "at": "2026-12-25T10:45:20Z",
   "url": "https://www.anthropic.com/legal/supported-regions",
   "status": 200
  },
  "openai-countries": {
   "ok": true,
-  "at": "2026-12-25T01:25:27Z",
+  "at": "2026-12-25T10:45:21Z",
   "url": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
   "status": 200
  },
  "galaxy-ai-langs": {
   "ok": true,
-  "at": "2026-12-25T01:25:28Z",
+  "at": "2026-12-25T10:45:22Z",
   "url": "https://www.samsung.com/levant/support/mobile-devices/galaxy-ai-languages-usage-guide/",
   "status": 200
  },
  "community-whereisenabled": {
   "ok": true,
-  "at": "2026-12-25T01:25:29Z",
+  "at": "2026-12-25T10:45:23Z",
   "url": "https://www.whereisenabled.com/country/il/",
-  "status": 304
+  "status": 200
  },
  "community-rollout": {
   "ok": true,
-  "at": "2026-12-25T01:25:30Z",
+  "at": "2026-12-25T10:45:24Z",
   "url": "https://rollout.watch/country/il",
   "status": 200
  },
  "community-play-il": {
   "ok": true,
-  "at": "2026-12-25T01:25:31Z",
+  "at": "2026-12-25T10:45:24Z",
   "url": "https://googleplaycensorship.com/play-store-monitor/na/il",
   "status": 200
  },
  "youtube-premium": {
-  "ok": true,
-  "at": "2026-12-25T01:25:31Z",
-  "url": "https://support.google.com/youtube/answer/6307365?hl=en",
-  "status": 200
+  "ok": false,
+  "at": "2026-12-25T10:45:25Z",
+  "error": "HTTP Error 429: Too Many Requests",
+  "url": "https://support.google.com/youtube/answer/6307365?hl=en"
  },
  "youtube-music": {
-  "ok": true,
-  "at": "2026-12-25T01:25:32Z",
-  "url": "https://support.google.com/youtubemusic/answer/6313540?hl=en",
-  "status": 200
+  "ok": false,
+  "at": "2026-12-25T10:45:25Z",
+  "error": "HTTP Error 429: Too Many Requests",
+  "url": "https://support.google.com/youtubemusic/answer/6313540?hl=en"
  },
  "chrome-gemini": {
-  "ok": true,
-  "at": "2026-12-25T01:25:32Z",
-  "url": "https://support.google.com/chrome/answer/16283624?hl=en",
-  "status": 200
+  "ok": false,
+  "at": "2026-12-25T10:45:25Z",
+  "error": "HTTP Error 429: Too Many Requests",
+  "url": "https://support.google.com/chrome/answer/16283624?hl=en"
  },
  "photos-ask": {
-  "ok": true,
-  "at": "2026-12-25T01:25:33Z",
-  "url": "https://support.google.com/photos/answer/15318661?hl=en",
-  "status": 200
+  "ok": false,
+  "at": "2026-12-25T10:45:26Z",
+  "error": "HTTP Error 429: Too Many Requests",
+  "url": "https://support.google.com/photos/answer/15318661?hl=en"
  }
 }
