@@ -1,5 +1,19 @@
 [
  {
+  "at": "2026-12-31T17:18:45Z",
+  "kind": "page",
+  "source": "community-play-il",
+  "company": "קהילה",
+  "product": "אפליקציות שחסרות בחנות הישראלית",
+  "url": "https://googleplaycensorship.com/play-store-monitor/na/il",
+  "added": [
+   "Google Play in Israel looks typical: about as many widely-used apps are missing here as in most others Google operates. 17.0% of the apps with 10,000+ user ratings worldwide that we have tested here are unavailable but still available somewhere else — 326 of 1,914, against 19.0% for the typical storefront."
+  ],
+  "removed": [
+   "Google Play in Israel looks typical: about as many widely-used apps are missing here as in most others Google operates. 17.2% of the apps with 10,000+ user ratings worldwide that we have tested here are unavailable but still available somewhere else — 325 of 1,894, against 19.1% for the typical storefront."
+  ]
+ },
+ {
   "at": "2026-12-31T06:43:23Z",
   "kind": "page",
   "source": "community-play-il",
