@@ -1,58 +1,58 @@
 {
  "feed:workspace-updates": {
   "ok": true,
-  "at": "2026-12-31T12:43:28Z",
+  "at": "2027-01-01T13:12:35Z",
   "url": "https://workspaceupdates.googleblog.com/feeds/posts/default"
  },
  "feed:google-blog": {
   "ok": true,
-  "at": "2026-12-31T12:43:28Z",
+  "at": "2027-01-01T13:12:35Z",
   "url": "https://blog.google/rss/"
  },
  "feed:gemini-release-notes": {
   "ok": true,
-  "at": "2026-12-31T12:43:29Z",
+  "at": "2027-01-01T13:12:35Z",
   "url": "https://gemini.google/release-notes/"
  },
  "feed:claude-release-notes": {
   "ok": true,
-  "at": "2026-12-31T12:43:29Z",
+  "at": "2027-01-01T13:12:35Z",
   "url": "https://support.claude.com/en/articles/12138966-release-notes"
  },
  "feed:samsung-newsroom": {
   "ok": true,
-  "at": "2026-12-31T12:43:29Z",
+  "at": "2027-01-01T13:12:36Z",
   "url": "https://news.samsung.com/global/feed"
  },
  "feed:9to5google": {
   "ok": true,
-  "at": "2026-12-31T12:43:29Z",
+  "at": "2027-01-01T13:12:36Z",
   "url": "https://9to5google.com/feed/"
  },
  "feed:gadgety": {
-  "ok": false,
-  "at": "2026-12-31T12:43:29Z",
-  "url": "https://www.gadgety.co.il/feed/",
-  "error": "HTTP Error 403: Forbidden"
+  "ok": true,
+  "at": "2027-01-01T13:12:42Z",
+  "url": "https://www.gadgety.co.il/feed/"
  },
  "feed:geektime": {
-  "ok": true,
-  "at": "2026-12-31T12:43:32Z",
-  "url": "https://www.geektime.co.il/feed/"
+  "ok": false,
+  "at": "2027-01-01T13:12:42Z",
+  "url": "https://www.geektime.co.il/feed/",
+  "error": "HTTP Error 403: Forbidden"
  },
  "feed:openai-release-notes": {
   "ok": true,
-  "at": "2026-12-31T12:43:32Z",
+  "at": "2027-01-01T13:12:43Z",
   "url": "https://openai.com/products/release-notes/rss.xml"
  },
  "feed:chatgpt-release-notes": {
   "ok": true,
-  "at": "2026-12-31T12:43:32Z",
+  "at": "2027-01-01T13:12:43Z",
   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
  },
  "feed:openai-news": {
   "ok": true,
-  "at": "2026-12-31T12:43:33Z",
+  "at": "2027-01-01T13:12:43Z",
   "url": "https://openai.com/news/rss.xml"
  },
  "gemini-features": {
