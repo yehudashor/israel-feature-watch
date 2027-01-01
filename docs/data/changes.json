@@ -1,5 +1,31 @@
 [
  {
+  "at": "2027-01-01T07:10:09Z",
+  "kind": "page",
+  "source": "community-rollout",
+  "company": "קהילה",
+  "product": "rollout.watch: ישראל",
+  "url": "https://rollout.watch/country/il",
+  "added": [
+   "AI<ILIL<ISRAEL<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<6A0L0N<<CHATGPT<OPENAI<API<CLAUDE<AP<<20270101"
+  ],
+  "removed": [
+   "AI<ILIL<ISRAEL<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<6A0L0N<<CHATGPT<OPENAI<API<CLAUDE<AP<<20261231"
+  ]
+ },
+ {
+  "at": "2027-01-01T07:10:08Z",
+  "kind": "page",
+  "source": "galaxy-ai-langs",
+  "company": "Samsung",
+  "product": "Galaxy AI: שפות",
+  "url": "https://www.samsung.com/levant/support/mobile-devices/galaxy-ai-languages-usage-guide/",
+  "added": [
+   "ישראל / עברית"
+  ],
+  "removed": []
+ },
+ {
   "at": "2026-12-31T17:18:45Z",
   "kind": "page",
   "source": "community-play-il",
