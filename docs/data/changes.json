@@ -1,5 +1,31 @@
 [
  {
+  "at": "2027-01-01T17:34:21Z",
+  "kind": "page",
+  "source": "community-play-il",
+  "company": "קהילה",
+  "product": "אפליקציות שחסרות בחנות הישראלית",
+  "url": "https://googleplaycensorship.com/play-store-monitor/na/il",
+  "added": [
+   "Google Play in Israel looks typical: about as many widely-used apps are missing here as in most others Google operates. 17.0% of the apps with 10,000+ user ratings worldwide that we have tested here are unavailable but still available somewhere else — 326 of 1,918, against 19.0% for the typical storefront."
+  ],
+  "removed": [
+   "Google Play in Israel looks typical: about as many widely-used apps are missing here as in most others Google operates. 17.0% of the apps with 10,000+ user ratings worldwide that we have tested here are unavailable but still available somewhere else — 326 of 1,914, against 19.0% for the typical storefront."
+  ]
+ },
+ {
+  "at": "2027-01-01T17:34:19Z",
+  "kind": "page",
+  "source": "galaxy-ai-langs",
+  "company": "Samsung",
+  "product": "Galaxy AI: שפות",
+  "url": "https://www.samsung.com/levant/support/mobile-devices/galaxy-ai-languages-usage-guide/",
+  "added": [],
+  "removed": [
+   "ישראל / עברית"
+  ]
+ },
+ {
   "at": "2027-01-01T07:10:09Z",
   "kind": "page",
   "source": "community-rollout",
